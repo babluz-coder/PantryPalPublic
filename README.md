@@ -76,7 +76,7 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
 
 PantryPal Family
-Email: cloudbyteinnovations@gmail.com
+Email: support@cloudbyteinnovations.com
 App: com.pantrypalfamily.app
 
 By using PantryPal, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.
